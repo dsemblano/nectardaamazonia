@@ -1300,11 +1300,11 @@ figure {
 }
 
 .product-callout__media {
-    grid-area: media;
-    width: 12rem;
-    max-width: 100%;
-    justify-self: center;
-    margin: 0;
+  grid-area: media;
+  width: 100%;
+  max-width: 100%;
+  justify-self: center;
+  margin: 0;
 }
 
 .product-callout__image {
@@ -1314,7 +1314,7 @@ figure {
     height: 12rem;
     object-fit: contain;
     margin: 0;
-    border-radius: 0.5rem;
+    border-radius: 1.5rem;
 }
 
 .product-callout__content {
