@@ -1279,11 +1279,23 @@ figure {
 
 /* Product Callout */
 @layer components {
+  /* Estilo base comum do bloco */
   .wp-block-acf-product-callout.product-callout {
-    @apply grid grid-cols-[minmax(0,1fr)] content-start items-center gap-6 lg:!w-3/5 h-auto min-h-0 my-8 p-6 border-[var(--color-verde)]/60 border-2 rounded-xl lg:!mx-auto;
+    @apply grid grid-cols-[minmax(0,1fr)] content-start items-center gap-6 h-auto min-h-0 my-8 p-6 border-[var(--color-verde)]/60 border-2 rounded-xl lg:!mx-auto;
     grid-template-areas:
       "media"
       "content";
+  }
+
+  /* Páginas comuns + Páginas do WooCommerce (Loja, Categorias, etc.) */
+  body.page .wp-block-acf-product-callout.product-callout,
+  body.woocommerce-page:not(.single-product) .wp-block-acf-product-callout.product-callout {
+    @apply lg:!w-3/5;
+  }
+
+  /* Posts no desktop */
+  body.single-post .wp-block-acf-product-callout.product-callout {
+    @apply lg:!w-fit;
   }
 }
 
