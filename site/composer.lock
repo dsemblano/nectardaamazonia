@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "8b9c207f818c58d863da3768b9f31965",
+    "content-hash": "73ad6e487b17bf7fb51214a1b61de36d",
     "packages": [
         {
             "name": "brick/math",
@@ -7848,68 +7848,6 @@
             "time": "2026-10-19T06:44:39+00:00"
         },
         {
-            "name": "wp-plugin/fast-cart",
-            "version": "1.2.5",
-            "source": {
-                "type": "svn",
-                "url": "https://plugins.svn.wordpress.org/fast-cart/",
-                "reference": "tags/1.2.5"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/fast-cart.1.2.5.zip"
-            },
-            "require": {
-                "composer/installers": "~1.0|~2.0"
-            },
-            "type": "wordpress-plugin",
-            "notification-url": "https://wp-packages.org/downloads",
-            "authors": [
-                {
-                    "name": "WPXtension"
-                }
-            ],
-            "description": "A WooCommerce Side Cart plugin to create the most attractive and effective Ajax side carts 🛒️",
-            "homepage": "https://wpxtension.com/",
-            "support": {
-                "changelog": "https://wordpress.org/plugins/fast-cart/#developers",
-                "issues": "https://wordpress.org/support/plugin/fast-cart",
-                "source": "https://plugins.svn.wordpress.org/fast-cart"
-            },
-            "time": "2026-09-29T13:03:58+00:00"
-        },
-        {
-            "name": "wp-plugin/foogallery",
-            "version": "3.3.37",
-            "source": {
-                "type": "svn",
-                "url": "https://plugins.svn.wordpress.org/foogallery/",
-                "reference": "tags/3.3.37"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/foogallery.3.3.37.zip"
-            },
-            "require": {
-                "composer/installers": "~1.0|~2.0"
-            },
-            "type": "wordpress-plugin",
-            "notification-url": "https://wp-packages.org/downloads",
-            "authors": [
-                {
-                    "name": "FooPlugins"
-                }
-            ],
-            "description": "Create responsive photo, image and masonry galleries in WordPress with FooGallery, plus carousel, lightbox, albums, SEO and video gallery support.",
-            "homepage": "https://fooplugins.com/foogallery-wordpress-gallery-plugin/",
-            "support": {
-                "changelog": "https://wordpress.org/plugins/foogallery/#developers",
-                "issues": "https://wordpress.org/support/plugin/foogallery",
-                "source": "https://plugins.svn.wordpress.org/foogallery"
-            },
-            "time": "2026-11-09T09:12:54+00:00"
-        },
-        {
             "name": "wp-plugin/freesoul-deactivate-plugins",
             "version": "2.8.0",
             "source": {
@@ -8000,37 +7938,6 @@
                 "source": "https://plugins.svn.wordpress.org/infixs-correios-automatico"
             },
             "time": "2026-11-24T00:56:48+00:00"
-        },
-        {
-            "name": "wp-plugin/meow-gallery",
-            "version": "5.6.2",
-            "source": {
-                "type": "svn",
-                "url": "https://plugins.svn.wordpress.org/meow-gallery/",
-                "reference": "tags/5.6.2"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/meow-gallery.5.6.2.zip"
-            },
-            "require": {
-                "composer/installers": "~1.0|~2.0"
-            },
-            "type": "wordpress-plugin",
-            "notification-url": "https://wp-packages.org/downloads",
-            "authors": [
-                {
-                    "name": "Jordy Meow"
-                }
-            ],
-            "description": "Tired of slow, bloated gallery plugins? Here is the answer! ☺️ Polished, beautiful galleries that are blazing fast. No bloat. Enjoy! 💕",
-            "homepage": "https://meowapps.com",
-            "support": {
-                "changelog": "https://wordpress.org/plugins/meow-gallery/#developers",
-                "issues": "https://wordpress.org/support/plugin/meow-gallery",
-                "source": "https://plugins.svn.wordpress.org/meow-gallery"
-            },
-            "time": "2026-11-13T23:02:24+00:00"
         },
         {
             "name": "wp-plugin/optimole-wp",
