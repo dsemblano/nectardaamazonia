@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "73ad6e487b17bf7fb51214a1b61de36d",
+    "content-hash": "f7775a540bab93cb463c3fea48341e60",
     "packages": [
         {
             "name": "brick/math",
@@ -7848,6 +7848,37 @@
             "time": "2026-10-19T06:44:39+00:00"
         },
         {
+            "name": "wp-plugin/foogallery",
+            "version": "3.3.37",
+            "source": {
+                "type": "svn",
+                "url": "https://plugins.svn.wordpress.org/foogallery/",
+                "reference": "tags/3.3.37"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://downloads.wordpress.org/plugin/foogallery.3.3.37.zip"
+            },
+            "require": {
+                "composer/installers": "~1.0|~2.0"
+            },
+            "type": "wordpress-plugin",
+            "notification-url": "https://wp-packages.org/downloads",
+            "authors": [
+                {
+                    "name": "FooPlugins"
+                }
+            ],
+            "description": "Create responsive photo, image and masonry galleries in WordPress with FooGallery, plus carousel, lightbox, albums, SEO and video gallery support.",
+            "homepage": "https://fooplugins.com/foogallery-wordpress-gallery-plugin/",
+            "support": {
+                "changelog": "https://wordpress.org/plugins/foogallery/#developers",
+                "issues": "https://wordpress.org/support/plugin/foogallery",
+                "source": "https://plugins.svn.wordpress.org/foogallery"
+            },
+            "time": "2026-11-09T09:12:54+00:00"
+        },
+        {
             "name": "wp-plugin/freesoul-deactivate-plugins",
             "version": "2.8.0",
             "source": {
@@ -7877,37 +7908,6 @@
                 "source": "https://plugins.svn.wordpress.org/freesoul-deactivate-plugins"
             },
             "time": "2026-11-26T21:51:47+00:00"
-        },
-        {
-            "name": "wp-plugin/gtm-kit",
-            "version": "2.24.0",
-            "source": {
-                "type": "svn",
-                "url": "https://plugins.svn.wordpress.org/gtm-kit/",
-                "reference": "tags/2.24.0"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/gtm-kit.2.24.0.zip"
-            },
-            "require": {
-                "composer/installers": "~1.0|~2.0"
-            },
-            "type": "wordpress-plugin",
-            "notification-url": "https://wp-packages.org/downloads",
-            "authors": [
-                {
-                    "name": "TLA Media"
-                }
-            ],
-            "description": "Google Tag Manager and GA4 integration. Including WooCommerce data for Google Analytics 4 and support for server side GTM.",
-            "homepage": "https://gtmkit.com/",
-            "support": {
-                "changelog": "https://wordpress.org/plugins/gtm-kit/#developers",
-                "issues": "https://wordpress.org/support/plugin/gtm-kit",
-                "source": "https://plugins.svn.wordpress.org/gtm-kit"
-            },
-            "time": "2026-11-09T22:41:41+00:00"
         },
         {
             "name": "wp-plugin/infixs-correios-automatico",
