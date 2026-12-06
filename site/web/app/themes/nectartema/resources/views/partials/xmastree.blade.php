@@ -1,11 +1,42 @@
-<div class="container-xmas container">
+<div class="container-xmas">
   <div class="xmas-scene">
     <div class="star"></div>
-    <div class="pressie">
-      <div class="cover"></div>
-      <div class="wrap"></div>
-      <div class="ribbon"></div>
+
+    <!-- Abelha voando -->
+    <div class="bee">
+      <div class="bee-body"></div>
+      <div class="bee-wing-left"></div>
+      <div class="bee-wing-right"></div>
     </div>
+
+    <!-- Abelha voando -->
+    <div class="bee2">
+      <div class="bee-body"></div>
+      <div class="bee-wing-left"></div>
+      <div class="bee-wing-right"></div>
+    </div>
+
+    <!-- Pote 1: esquerda -->
+    <div class="honey-pot">
+      <div class="honey-lid"></div>
+      <div class="honey-drip"></div>
+      <div class="honey-label"></div>
+    </div>
+
+    <!-- Pote 2: direita (onde ficava o presente) -->
+    <div class="honey-pot two">
+      <div class="honey-lid"></div>
+      <div class="honey-drip"></div>
+      <div class="honey-label"></div>
+    </div>
+
+    <!-- Pote 3: menor, levemente à frente/direita -->
+    <div class="honey-pot three">
+      <div class="honey-lid"></div>
+      <div class="honey-drip"></div>
+      <div class="honey-label"></div>
+    </div>
+
     <div class="tree">
       <div class="base"></div>
       <div class="layer">
