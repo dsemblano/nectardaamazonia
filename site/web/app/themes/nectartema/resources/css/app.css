@@ -614,7 +614,7 @@ body.sage {
 }
 
 .hero-colmeia {
-  @apply px-2 py-2 rounded-lg text-lg font-bold hover:scale-105 transition-transform duration-300 ease-in-out text-mel hover:text-p bg-transparent hover:bg-mel border-solid border-mel border-2 brightness-[80%] hover:shadow-lg;
+  @apply px-4 py-2 rounded-lg text-lg font-bold backdrop-blur-md bg-black/25 hover:bg-mel text-mel hover:text-p border-2 border-solid border-mel transition-all duration-300 ease-in-out hover:scale-105 hover:shadow-lg;
 }
 
 .product-button {
@@ -1262,6 +1262,7 @@ figure {
 }
 
 .shrink {
+  @apply backdrop-blur-md bg-header/80 transition-all duration-300 ease-in-out;
   #logoonly {
     @apply relative bottom-3 lg:bottom-5 h-full;
   }
