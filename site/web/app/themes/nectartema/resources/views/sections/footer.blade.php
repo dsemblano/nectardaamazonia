@@ -1,6 +1,6 @@
 <footer id="footer" class="content-info bg-footer">
     <div
-        class="container max-w-none text-p prose:a:text-p py-6">
+        class="container max-w-none text-p prose:a:text-p py-6 flex flex-row">
         @php(dynamic_sidebar('sidebar-footer'))
         <div class="text-sm mt-4 flex flex-col items-center copyright border-gray-500 border-t border-solid pt-8 gap-2 text-white">
             <span class="z-10 font-bold text-p">© 2009 - {{ date('Y') }} 
@@ -9,5 +9,5 @@
             </span>
         </div>
     </div>
-
+    @include('partials.xmastree')
 </footer>

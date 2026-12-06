@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "cb310d8263398039d68090d1f94fd497",
+    "content-hash": "a99fa16df59680760b02b7b75174a163",
     "packages": [
         {
             "name": "brick/math",
@@ -7877,6 +7877,37 @@
                 "source": "https://plugins.svn.wordpress.org/freesoul-deactivate-plugins"
             },
             "time": "2026-12-04T13:36:09+00:00"
+        },
+        {
+            "name": "wp-plugin/generateblocks",
+            "version": "2.5.1",
+            "source": {
+                "type": "svn",
+                "url": "https://plugins.svn.wordpress.org/generateblocks/",
+                "reference": "tags/2.5.1"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://downloads.wordpress.org/plugin/generateblocks.2.5.1.zip"
+            },
+            "require": {
+                "composer/installers": "~1.0|~2.0"
+            },
+            "type": "wordpress-plugin",
+            "notification-url": "https://wp-packages.org/downloads",
+            "authors": [
+                {
+                    "name": "Tom"
+                }
+            ],
+            "description": "A small collection of lightweight WordPress blocks that can accomplish nearly anything.",
+            "homepage": "https://generateblocks.com",
+            "support": {
+                "changelog": "https://wordpress.org/plugins/generateblocks/#developers",
+                "issues": "https://wordpress.org/support/plugin/generateblocks",
+                "source": "https://plugins.svn.wordpress.org/generateblocks"
+            },
+            "time": "2026-11-10T14:54:18+00:00"
         },
         {
             "name": "wp-plugin/infixs-correios-automatico",
