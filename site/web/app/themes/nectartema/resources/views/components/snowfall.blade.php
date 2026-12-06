@@ -4,7 +4,7 @@
 
 <div class="snowfall" aria-hidden="true">
   {{-- @for ($i = 0; $i < 40; $i++) --}}
-  @for ($i = 0; $i < 15; $i++)
+  @for ($i = 0; $i < 10; $i++)
     @php
       $duration = random_int(8, 20);
       $delay = random_int(0, $duration);
