@@ -58,7 +58,7 @@ if (scrollY > 50) {
 } else {
   // Estado original ao voltar para o topo
   if (banner) banner.classList.remove('shrink', 'bottom-6', 'h-16')
-    banner.classList.add('notshrink')
+    banner.classList.remove('notshrink')
   if (bannerInner) {
     // Remove apenas a classe adicionada pelo scroll sem injetar py-4
     bannerInner.classList.remove('py-2', 'py-4')

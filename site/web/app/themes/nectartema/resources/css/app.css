@@ -1262,7 +1262,17 @@ figure {
 }
 
 .shrink {
-  @apply backdrop-blur-md bg-header/80 transition-all duration-300 ease-in-out;
+  @apply bg-transparent;
+
+  &::before {
+    content: "";
+    @apply absolute inset-0 -z-10 backdrop-blur-md bg-header/80 pointer-events-none;
+  }
+
+  #menu-mobile {
+    @apply  backdrop-blur-md bg-header/80;
+  }
+
   #logoonly {
     @apply relative bottom-3 lg:bottom-5 h-full;
   }
