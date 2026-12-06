@@ -24,6 +24,25 @@
   transform: rotate(10deg);
 }
 
+.socks {
+  animation: 1s sock-pulse linear infinite;
+}
+
+@keyframes sock-pulse {
+  0% {
+    transform: rotate(10deg);
+  }
+  20% {
+    transform: rotate(15deg);
+  }
+  40% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(10deg);
+  }
+}
+
 .socks.two {
   top: 143px;
   left: -40px;
