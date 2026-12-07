@@ -19,10 +19,10 @@
 
     <div class="container h-dvh relative z-10">
         <div
-            class="prose lg:prose-lg prose-a:no-underline text-left h-dvh md:w-dvh md:h-full leading-loose flex flex-col justify-center pb-16">
+            class="prose lg:prose-lg prose-a:no-underline prose-h1:mb-2 text-left h-dvh md:w-dvh md:h-full leading-loose flex flex-col justify-center pb-16">
             <p class="hero_eyebrow text-mel font-bold not-prose mb-2">Néctar da Amazônia</p>
-            <h1 class="text-white text-3xl md:text-4xl lg:text-5xl">O sabor da floresta em cada gota.</h1>
-            <p class="hero_description text-white font-normal text-xl md:text-3xl mb-10">
+            <h1 class="text-white text-4xl lg:text-6xl">O sabor da floresta em cada gota.</h1>
+            <p class="hero_description text-white font-normal text-base md:text-2xl mb-4">
 
                 Descubra os méis de abelhas nativas da Amazônia, vindos de pequenos produtores da região. Variedades com
                 sabores e características próprias, que refletem a diversidade da floresta.
