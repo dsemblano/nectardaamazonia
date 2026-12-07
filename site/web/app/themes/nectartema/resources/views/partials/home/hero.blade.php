@@ -11,8 +11,8 @@
         <source srcset="{{ Vite::asset('resources/images/loja_compressed.webp') }}" type="image/webp">
 
         <!-- 3. Native fallback (This is where your layout classes MUST sit) -->
-        <img class="hero-bg-img" src="{{ Vite::asset('resources/images/loja_compressed.webp') }}" data-opt-lazy-loaded="false"
-            fetchpriority="high" class="hero-bg-img no-lazy w-full object-cover optml-skip"
+        <img class="hero-bg-img" src="{{ Vite::asset('resources/images/loja_compressed.webp') }}"
+            data-opt-lazy-loaded="false" fetchpriority="high" class="hero-bg-img no-lazy w-full object-cover optml-skip"
             alt="">
     </picture>
     <div class="hero-bg-overlay"></div>
@@ -23,11 +23,14 @@
             <p class="hero_eyebrow text-mel font-bold not-prose mb-2">Néctar da Amazônia</p>
             <h1 class="text-white text-3xl md:text-4xl lg:text-5xl">O sabor da floresta em cada gota.</h1>
             <p class="hero_description text-white font-normal text-xl md:text-3xl mb-10">
-                Mel autêntico de abelhas sem ferrão da Amazônia para uma experiência única de sabor e natureza.
+
+                Descubra os méis de abelhas nativas da Amazônia, vindos de pequenos produtores da região. Variedades com
+                sabores e características próprias, que refletem a diversidade da floresta.
             </p>
             <div class="flex flex-col md:flex-row gap-4">
-                <a href="/loja" class="hero-cta w-fit">Explore nossos méis 🍯</a>
-                <a href="/orcamento-instalacao-de-meliponarios" class="hero-colmeia w-fit">Quero meu Meliponário 🏡🐝</a>
+                <a href="/loja" class="hero-cta w-fit">Explore nosso mel 🍯</a>
+                <a href="/orcamento-instalacao-de-meliponarios" class="hero-colmeia w-fit">Quero meu Meliponário
+                    🏡🐝</a>
             </div>
         </div>
     </div>
