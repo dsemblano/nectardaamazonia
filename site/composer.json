@@ -53,7 +53,6 @@
     "wp-plugin/contact-form-7": ">=6.0.6",
     "wp-plugin/debug-log-manager": "^2.5",
     "wp-plugin/freesoul-deactivate-plugins": "^2.6",
-    "wp-plugin/generateblocks": "^2.5",
     "wp-plugin/infixs-correios-automatico": "^1.7",
     "wp-plugin/optimole-wp": "^4.2",
     "wp-plugin/print-invoices-packing-slip-labels-for-woocommerce": "^5.0",
