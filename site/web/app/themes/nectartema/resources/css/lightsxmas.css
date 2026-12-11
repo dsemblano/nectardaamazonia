@@ -1,0 +1,52 @@
+/* Xmas lights effects */
+.xmas-lights::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 3px;
+  background-color: #333;
+}
+
+.xmas-lights li {
+  animation: xmas-blink 1.4s infinite ease-in-out;
+}
+
+.xmas-lights li:nth-child(4n + 1) {
+  --bulb-color: 255, 220, 60;
+  animation-delay: 0s;
+}
+
+.xmas-lights li:nth-child(4n + 2) {
+  --bulb-color: 255, 65, 165;
+  animation-delay: 0.35s;
+}
+
+.xmas-lights li:nth-child(4n + 3) {
+  --bulb-color: 0, 225, 255;
+  animation-delay: 0.7s;
+}
+
+.xmas-lights li:nth-child(4n + 4) {
+  --bulb-color: 70, 255, 130;
+  animation-delay: 1.05s;
+}
+
+@keyframes xmas-blink {
+  0%, 100% {
+    background-color: rgb(var(--bulb-color));
+    box-shadow: 0 2px 14px 3px rgba(var(--bulb-color), 0.9);
+  }
+  50% {
+    background-color: rgba(var(--bulb-color), 0.45);
+    box-shadow: 0 2px 6px 1px rgba(var(--bulb-color), 0.25);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .xmas-lights li {
+    animation: none;
+    background-color: rgb(var(--bulb-color, 255, 220, 60));
+  }
+}
