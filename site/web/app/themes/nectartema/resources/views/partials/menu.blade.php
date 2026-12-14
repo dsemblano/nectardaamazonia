@@ -4,7 +4,7 @@
             {{-- Parent Menu Item Container --}}
             <li class="{{ $item->classes }} relative group transition-all duration-500 ease-in-out py-4">
                 <a href="{{ $item->url }}"
-                    class="px-3 py-2 rounded no-underline opacity-100 transition duration-300 inline-flex items-center hover:bg-mel/10 {{ $item->active ? 'text-mel font-semibold' : 'text-p' }}"
+                    class="px-3 py-2 rounded no-underline opacity-100 transition duration-300 inline-flex items-center hover:bg-mel/10 {{ $item->active ? 'text-menu font-semibold' : 'text-p' }}"
                     @if ($item->active || $item->activeAncestor) aria-current="{{ $item->active ? 'page' : 'true' }}" @endif>
                     {{ $item->label }}
                     
@@ -20,7 +20,7 @@
                         @foreach ($item->children as $child)
                             <li class="{{ $child->classes }} w-full clear-both py-2 px-4 rounded transition duration-200 hover:bg-mel/20">
                                 <a href="{{ $child->url }}"
-                                    class="block text-sm no-underline {{ $child->active ? 'text-mel font-semibold' : 'text-p' }}"
+                                    class="block text-sm no-underline {{ $child->active ? 'text-menu font-semibold' : 'text-p' }}"
                                     @if ($child->active || $child->activeAncestor) aria-current="{{ $child->active ? 'page' : 'true' }}" @endif>
                                     {{ $child->label }}
                                 </a>
@@ -71,7 +71,7 @@
                         
                         <div class="flex items-center justify-between border-b border-gray-100">
                             <a href="{{ $item->url }}" @click="mobileOpen = false"
-                                class="text-base no-underline {{ $item->active ? 'text-mel' : 'text-p' }}"
+                                class="text-base no-underline {{ $item->active ? 'text-menu' : 'text-p' }}"
                                 @if ($item->active || $item->activeAncestor) aria-current="{{ $item->active ? 'page' : 'true' }}" @endif>
                                 {{ $item->label }}
                             </a>
@@ -95,7 +95,7 @@
                                 @foreach ($item->children as $child)
                                     <li class="{{ $child->classes }} w-full clear-both py-2">
                                         <a href="{{ $child->url }}" @click="mobileOpen = false"
-                                            class="block text-base no-underline {{ $child->active ? 'text-mel' : 'text-gray-600' }}">
+                                            class="block text-base no-underline {{ $child->active ? 'text-menu' : 'text-gray-600' }}">
                                             {{ $child->label }}
                                         </a>
                                     </li>
@@ -108,7 +108,7 @@
                     @if (function_exists('wc_get_cart_url') && $item->url === wc_get_cart_url())
                         <li class="menu-item py-3 border-b border-gray-100">
                             <a href="{{ $item->url }}" @click="mobileOpen = false"
-                                class="fc-cart-menu-item-link block text-xl {{ $item->active ? 'text-mel' : 'text-gray-800' }}">
+                                class="fc-cart-menu-item-link block text-xl {{ $item->active ? 'text-menu' : 'text-gray-800' }}">
                                 <span class="fc-menu-item-inner" data-count="{{ WC()->cart->get_cart_contents_count() }}">
                                     <span class="fc-icon-shopping-basket"></span>
                                     <span class="fc-menu-item-inner-subtotal">{!! WC()->cart->get_cart_subtotal() !!}</span>

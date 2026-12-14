@@ -23,6 +23,7 @@
   --color-headingprimary: #FEBE15;
   --color-secondary: #d97706;
   --color-mel: #b8933a;
+  --color-menu: #6D4C03;
   /* --color-marrom: #402810; */
   --color-marrom: #7B4F1E;
   --color-verde: #294023;
@@ -385,13 +386,13 @@ p {
 /* Section */
 /* Cor fixa do link (independente de hover) */
 .page:not(.home) :is(section.wp-block-zolo-container, article.wp-block-zolo-container) :is(a, a strong),
-.prose :is(a, a strong) {
+.prose :is(a, a strong), .wp-block-latest-posts__post-title {
   color: var(--color-melescuro);
 }
 
 /* Sublinhado e cor no hover */
 .page:not(.home) :is(section.wp-block-zolo-container, article.wp-block-zolo-container) :is(a:hover, a:hover strong),
-.prose :is(a:hover, a:hover strong) {
+.prose :is(a:hover, a:hover strong), .wp-block-latest-posts__post-title:hover {
   color: var(--color-melescuro);
   text-decoration-line: underline;
   text-decoration-color: currentColor;
@@ -1158,7 +1159,6 @@ figure {
     .wp-block-latest-posts__post-title {
       @apply text-xl no-underline hover:underline;
 
-      color: var(--color-verde);
     }
 
     img {
