@@ -49,6 +49,14 @@
   --animate-fade-in: fade-in 0.8s ease-out forwards;
   --color-nectar-gold: #D4AF37;
 }
+/* Tailwind v4 */
+@layer utilities {
+  .minha-classe :where(a):hover,
+  .minha-classe :where(a:hover strong) {
+    text-decoration-line: underline;
+    text-decoration-color: currentColor;
+  }
+}
 
 @utility reveal-on-scroll {
   opacity: 0;
@@ -375,6 +383,20 @@ p {
 /* FIM Header em cada página usando Zolo blocos */
 
 /* Section */
+/* Cor fixa do link (independente de hover) */
+.page:not(.home) :is(section.wp-block-zolo-container, article.wp-block-zolo-container) :is(a, a strong),
+.prose :is(a, a strong) {
+  color: var(--color-melescuro);
+}
+
+/* Sublinhado e cor no hover */
+.page:not(.home) :is(section.wp-block-zolo-container, article.wp-block-zolo-container) :is(a:hover, a:hover strong),
+.prose :is(a:hover, a:hover strong) {
+  color: var(--color-melescuro);
+  text-decoration-line: underline;
+  text-decoration-color: currentColor;
+}
+
 .page:not(.home) {
 
   h1 {
@@ -399,11 +421,6 @@ p {
     }
   }
 }
-
-/* .page:not(.wp-singular) h2.wp-block-heading,
-.page:not(.wp-singular) .wp-block-group p {
-  @apply prose lg:prose-lg text-white;
-} */
 
 /* mobile background */
 .h1-container {
@@ -924,7 +941,7 @@ figure.w-full img {
 }
 
 /* .wp-block-video {
-  @apply w-1/2 mx-auto rounded-lg shadow-lg;  
+  @apply w-1/2 mx-auto rounded-lg shadow-lg;
 } */
 
 .wp-block-video {
@@ -941,7 +958,7 @@ figure.w-full img {
   /* Apply the styling to the video itself */
   @apply w-full h-auto rounded-lg shadow-lg;
 
-  /* This ensures that when the video tag itself goes into fullscreen, 
+  /* This ensures that when the video tag itself goes into fullscreen,
      it ignores the container's width constraints */
   &:fullscreen {
     @apply w-full h-full rounded-none shadow-none;
@@ -1025,7 +1042,7 @@ figure.w-full img {
     &:not(:last-child)::after {
       content: "⬢";
       color: var(--color-secondary);
-      margin: 0 0.5rem; 
+      margin: 0 0.5rem;
       vertical-align: middle;
     }
 
