@@ -385,13 +385,13 @@ p {
 
 /* Section */
 /* Cor fixa do link (independente de hover) */
-.page:not(.home) :is(section.wp-block-zolo-container, article.wp-block-zolo-container) :is(a, a strong),
+.page:not(.home) :is(section.wp-block-zolo-container, article.wp-block-zolo-container) :is(a, a strong):not(.product-callout__link),
 .prose :is(a, a strong):not(.product-callout__link), .wp-block-latest-posts__post-title {
   color: var(--color-melescuro);
 }
 
 /* Sublinhado e cor no hover */
-.page:not(.home) :is(section.wp-block-zolo-container, article.wp-block-zolo-container) :is(a:hover, a:hover strong),
+.page:not(.home) :is(section.wp-block-zolo-container, article.wp-block-zolo-container) :is(a:hover, a:hover strong):not(.product-callout__link),
 .prose :is(a:hover, a:hover strong):not(.product-callout__link), .wp-block-latest-posts__post-title:hover {
   color: var(--color-melescuro);
   text-decoration-line: underline;
