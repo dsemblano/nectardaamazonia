@@ -2,7 +2,7 @@
   "name": "sage",
   "private": true,
   "engines": {
-    "node": "^20.19.0 || >=22.12.0"
+    "node": ">=22.13.0"
   },
   "type": "module",
   "scripts": {
@@ -25,6 +25,7 @@
     "laravel-vite-plugin": "^3.0.0",
     "tailwindcss": "^4.0.9",
     "vite": "^8.0.0",
+    "@roots/vite-plugin": "^2.3.0",
     "vite-plugin-static-copy": "^4.1.1"
   },
   "dependencies": {
