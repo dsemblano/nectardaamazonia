@@ -1378,7 +1378,7 @@ figure {
     padding: 0.625rem 1.125rem;
     border-radius: 0.375rem;
     background: #176b45;
-    color: #fff;
+    color: #fff !important;
     font-size: 0.875rem;
     font-weight: 600;
     line-height: 1.3;
