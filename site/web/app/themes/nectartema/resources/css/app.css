@@ -307,7 +307,7 @@ p {
 }
 
 .servicos-info {
-  @apply prose lg:prose-lg prose-a:no-underline prose-h2:mt-0 prose-figure:mt-0 prose-a:text-green-800 prose-a:text-lg;
+  @apply prose lg:prose-lg prose-a:no-underline prose-a:hover:underline prose-h2:mt-0 prose-figure:mt-0 prose-a:text-green-800 prose-a:text-lg;
 
   h3 {
     color: var(--color-verde);
@@ -385,17 +385,16 @@ p {
 
 /* Section */
 /* Cor fixa do link (independente de hover) */
-.page:not(.home) :is(section.wp-block-zolo-container, article.wp-block-zolo-container) :is(a, a strong):not(.product-callout__link),
-.prose :is(a, a strong):not(.product-callout__link), .wp-block-latest-posts__post-title {
-  color: var(--color-melescuro);
-}
 
-/* Sublinhado e cor no hover */
-.page:not(.home) :is(section.wp-block-zolo-container, article.wp-block-zolo-container) :is(a:hover, a:hover strong):not(.product-callout__link),
-.prose :is(a:hover, a:hover strong):not(.product-callout__link), .wp-block-latest-posts__post-title:hover {
+.page:not(.home) :is(section.wp-block-zolo-container, article.wp-block-zolo-container), .e-content a,
+.prose:is(a, a strong):not(.product-callout__link, .button-quemsomos) {
   color: var(--color-melescuro);
-  text-decoration-line: underline;
-  text-decoration-color: currentColor;
+
+  &:hover {
+    color: var(--color-melescuro);
+    text-decoration-line: underline;
+    text-decoration-color: currentColor;
+  }
 }
 
 .page:not(.home) {
@@ -1054,7 +1053,7 @@ figure.w-full img {
 
       &:hover {
         color: var(--color-mel);
-        text-decoration: none;
+        text-decoration: underline;
         transition: color 0.2s ease;
       }
     }
@@ -1157,7 +1156,11 @@ figure {
     @apply bg-white p-7 rounded-lg shadow-lg mb-4;
 
     .wp-block-latest-posts__post-title {
-      @apply text-xl no-underline hover:underline;
+      @apply text-xl no-underline hover:underline text-verde;
+
+      &:hover {
+        color: var(--color-verde);
+      }
 
     }
 

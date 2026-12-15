@@ -1,7 +1,7 @@
 <article @php(post_class('bg-white p-7 rounded-3xl shadow-lg mb-4'))>
     <header>
         <h2 class="entry-title text-2xl font-bold">
-            <a class="no-underline hover:underline" href="{{ get_permalink() }}">
+            <a class="no-underline hover:underline text-verde" href="{{ get_permalink() }}">
                 {!! $title !!}
             </a>
         </h2>
