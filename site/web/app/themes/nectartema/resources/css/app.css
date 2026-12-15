@@ -386,7 +386,7 @@ p {
 /* Section */
 /* Cor fixa do link (independente de hover) */
 
-.page:not(.home) :is(section.wp-block-zolo-container, article.wp-block-zolo-container), .e-content a,
+.e-content a,
 .prose:is(a, a strong):not(.product-callout__link, .button-quemsomos) {
   color: var(--color-melescuro);
 
