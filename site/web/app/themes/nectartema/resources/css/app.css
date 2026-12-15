@@ -1418,3 +1418,74 @@ figure {
         justify-self: start;
     }
 }
+
+
+/* Related posts */
+.rp4wp-related-posts {
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid #e5e7eb;
+}
+
+.rp4wp-related-posts > h3 {
+    margin: 0 0 1.25rem;
+    font-size: 1.35rem;
+}
+
+.rp4wp-related-posts ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.rp4wp-related-posts li {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.75rem;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.rp4wp-related-posts li:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+/* Reseta floats/larguras do CSS padrão do RP4WP */
+.rp4wp-related-posts .rp4wp-related-post-image,
+.rp4wp-related-posts .rp4wp-related-post-content {
+    float: none !important;
+    width: 100% !important;
+    margin: 0 !important;
+}
+
+.rp4wp-related-posts .rp4wp-related-post-image img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+.rp4wp-related-posts .rp4wp-related-post-content {
+    padding: 1rem;
+}
+
+.rp4wp-related-posts .rp4wp-related-post-content a {
+    display: block;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.4;
+    text-decoration: none;
+}
+
+.rp4wp-related-posts .rp4wp-related-post-content a:hover {
+    text-decoration: underline;
+}

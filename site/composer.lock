@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "cb310d8263398039d68090d1f94fd497",
+    "content-hash": "f92b2f9b32d538a2d80b574006baa1a8",
     "packages": [
         {
             "name": "brick/math",
@@ -8062,6 +8062,37 @@
                 "source": "https://plugins.svn.wordpress.org/regenerate-thumbnails"
             },
             "time": "2026-09-29T13:03:58+00:00"
+        },
+        {
+            "name": "wp-plugin/related-posts-for-wp",
+            "version": "3.0.1",
+            "source": {
+                "type": "svn",
+                "url": "https://plugins.svn.wordpress.org/related-posts-for-wp/",
+                "reference": "tags/3.0.1"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://downloads.wordpress.org/plugin/related-posts-for-wp.3.0.1.zip"
+            },
+            "require": {
+                "composer/installers": "~1.0|~2.0"
+            },
+            "type": "wordpress-plugin",
+            "notification-url": "https://wp-packages.org/downloads",
+            "authors": [
+                {
+                    "name": "Barry Kooij"
+                }
+            ],
+            "description": "The best WordPress plugin for related posts. Simple, flexible, powerful algorithm, and built-in caching. Fully set up with only 1 click!",
+            "homepage": "http://www.relatedpostsforwp.com/",
+            "support": {
+                "changelog": "https://wordpress.org/plugins/related-posts-for-wp/#developers",
+                "issues": "https://wordpress.org/support/plugin/related-posts-for-wp",
+                "source": "https://plugins.svn.wordpress.org/related-posts-for-wp"
+            },
+            "time": "2026-10-20T21:18:18+00:00"
         },
         {
             "name": "wp-plugin/wisp-gallery",
