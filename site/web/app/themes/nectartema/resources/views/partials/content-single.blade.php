@@ -61,7 +61,7 @@
                 </h1>
 
                 <p class="my-3 excerpt">
-                    {{ wp_trim_words(get_the_excerpt(), 40, '...') }}
+                    {{ wp_trim_words(get_the_excerpt(), 50, '...') }}
                 </p>
 
                 @include('partials.entry-meta')
