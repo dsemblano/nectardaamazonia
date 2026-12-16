@@ -4,6 +4,5 @@
 # database_app: sequel-ace
 # open:
 #   admin: "https://mysite.com/wp/wp-admin"
-
 vm:
   mount_type: virtiofs # 9p | virtiofs | reverse-sshfs
