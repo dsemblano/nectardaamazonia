@@ -67,7 +67,6 @@
     "wp-plugin/woocommerce-mercadopago": "^8.7",
     "wp-plugin/woocommerce-pdf-invoices-packing-slips": ">=4.5.2",
     "wp-plugin/wp-mail-smtp": ">=4.4.0",
-    "wp-plugin/zoloblocks": "^2.7",
     "wp-theme/ipsum": "^1.0",
     "wp-theme/twentytwentyfive": "^1.0",
     "wpengine/advanced-custom-fields-pro": "*"

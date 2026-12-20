@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "23d75d84a65d7628c707d1c0a9ee6ae2",
+    "content-hash": "2b1293772394b01786677280336380b5",
     "packages": [
         {
             "name": "brick/math",
@@ -8302,37 +8302,6 @@
                 "source": "https://plugins.svn.wordpress.org/wp-mail-smtp"
             },
             "time": "2026-12-10T09:20:35+00:00"
-        },
-        {
-            "name": "wp-plugin/zoloblocks",
-            "version": "2.8.9",
-            "source": {
-                "type": "svn",
-                "url": "https://plugins.svn.wordpress.org/zoloblocks/",
-                "reference": "tags/2.8.9"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/zoloblocks.2.8.9.zip"
-            },
-            "require": {
-                "composer/installers": "~1.0|~2.0"
-            },
-            "type": "wordpress-plugin",
-            "notification-url": "https://wp-packages.org/downloads",
-            "authors": [
-                {
-                    "name": "bdthemes"
-                }
-            ],
-            "description": "ZoloBlocks adds a library of advanced blocks, patterns, and page templates to the WordPress block editor.",
-            "homepage": "https://zoloblocks.com/",
-            "support": {
-                "changelog": "https://wordpress.org/plugins/zoloblocks/#developers",
-                "issues": "https://wordpress.org/support/plugin/zoloblocks",
-                "source": "https://plugins.svn.wordpress.org/zoloblocks"
-            },
-            "time": "2026-12-17T05:15:20+00:00"
         },
         {
             "name": "wp-theme/ipsum",
