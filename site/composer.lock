@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "673bec7762ca62ca93acf34beb1499fb",
+    "content-hash": "2cafafcdec8ff8b0b57d717256e5347c",
     "packages": [
         {
             "name": "brick/math",
@@ -7963,37 +7963,6 @@
             "time": "2026-11-25T17:47:41+00:00"
         },
         {
-            "name": "wp-plugin/print-invoices-packing-slip-labels-for-woocommerce",
-            "version": "5.0.5",
-            "source": {
-                "type": "svn",
-                "url": "https://plugins.svn.wordpress.org/print-invoices-packing-slip-labels-for-woocommerce/",
-                "reference": "tags/5.0.5"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/print-invoices-packing-slip-labels-for-woocommerce.5.0.5.zip"
-            },
-            "require": {
-                "composer/installers": "~1.0|~2.0"
-            },
-            "type": "wordpress-plugin",
-            "notification-url": "https://wp-packages.org/downloads",
-            "authors": [
-                {
-                    "name": "WebToffee"
-                }
-            ],
-            "description": "Auto-generate and attach WooCommerce PDF invoices and packing slips to order emails with customizable templates & bulk print options.",
-            "homepage": "https://www.webtoffee.com/product/woocommerce-pdf-invoices-packing-slips/",
-            "support": {
-                "changelog": "https://wordpress.org/plugins/print-invoices-packing-slip-labels-for-woocommerce/#developers",
-                "issues": "https://wordpress.org/support/plugin/print-invoices-packing-slip-labels-for-woocommerce",
-                "source": "https://plugins.svn.wordpress.org/print-invoices-packing-slip-labels-for-woocommerce"
-            },
-            "time": "2026-11-23T10:11:46+00:00"
-        },
-        {
             "name": "wp-plugin/query-monitor",
             "version": "4.2.0",
             "source": {
@@ -8240,6 +8209,37 @@
                 "source": "https://plugins.svn.wordpress.org/woocommerce-mercadopago"
             },
             "time": "2026-12-14T21:55:34+00:00"
+        },
+        {
+            "name": "wp-plugin/woocommerce-pdf-invoices-packing-slips",
+            "version": "6.0.2",
+            "source": {
+                "type": "svn",
+                "url": "https://plugins.svn.wordpress.org/woocommerce-pdf-invoices-packing-slips/",
+                "reference": "tags/6.0.2"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://downloads.wordpress.org/plugin/woocommerce-pdf-invoices-packing-slips.6.0.2.zip"
+            },
+            "require": {
+                "composer/installers": "~1.0|~2.0"
+            },
+            "type": "wordpress-plugin",
+            "notification-url": "https://wp-packages.org/downloads",
+            "authors": [
+                {
+                    "name": "WP Overnight"
+                }
+            ],
+            "description": "Create, print & automatically email PDF or XML Invoices & PDF Packing Slips for WooCommerce orders.",
+            "homepage": "https://wpovernight.com/downloads/woocommerce-pdf-invoices-packing-slips-bundle/",
+            "support": {
+                "changelog": "https://wordpress.org/plugins/woocommerce-pdf-invoices-packing-slips/#developers",
+                "issues": "https://wordpress.org/support/plugin/woocommerce-pdf-invoices-packing-slips",
+                "source": "https://plugins.svn.wordpress.org/woocommerce-pdf-invoices-packing-slips"
+            },
+            "time": "2026-12-16T18:50:30+00:00"
         },
         {
             "name": "wp-plugin/wp-mail-smtp",
