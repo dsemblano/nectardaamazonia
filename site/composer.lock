@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "2b1293772394b01786677280336380b5",
+    "content-hash": "673bec7762ca62ca93acf34beb1499fb",
     "packages": [
         {
             "name": "brick/math",
@@ -8240,37 +8240,6 @@
                 "source": "https://plugins.svn.wordpress.org/woocommerce-mercadopago"
             },
             "time": "2026-12-14T21:55:34+00:00"
-        },
-        {
-            "name": "wp-plugin/woocommerce-pdf-invoices-packing-slips",
-            "version": "6.0.2",
-            "source": {
-                "type": "svn",
-                "url": "https://plugins.svn.wordpress.org/woocommerce-pdf-invoices-packing-slips/",
-                "reference": "tags/6.0.2"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/woocommerce-pdf-invoices-packing-slips.6.0.2.zip"
-            },
-            "require": {
-                "composer/installers": "~1.0|~2.0"
-            },
-            "type": "wordpress-plugin",
-            "notification-url": "https://wp-packages.org/downloads",
-            "authors": [
-                {
-                    "name": "WP Overnight"
-                }
-            ],
-            "description": "Create, print & automatically email PDF or XML Invoices & PDF Packing Slips for WooCommerce orders.",
-            "homepage": "https://wpovernight.com/downloads/woocommerce-pdf-invoices-packing-slips-bundle/",
-            "support": {
-                "changelog": "https://wordpress.org/plugins/woocommerce-pdf-invoices-packing-slips/#developers",
-                "issues": "https://wordpress.org/support/plugin/woocommerce-pdf-invoices-packing-slips",
-                "source": "https://plugins.svn.wordpress.org/woocommerce-pdf-invoices-packing-slips"
-            },
-            "time": "2026-12-16T18:50:30+00:00"
         },
         {
             "name": "wp-plugin/wp-mail-smtp",
