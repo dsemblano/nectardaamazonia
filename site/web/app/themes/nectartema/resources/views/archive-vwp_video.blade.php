@@ -35,25 +35,21 @@
             @php($description = get_the_excerpt())
           @endif
 
-          <article class="group overflow-hidden p-7 rounded-3xl shadow-lg mb-4  bg-white ring-1 ring-gray-200">
+          <article class="bg-white p-7 rounded-3xl shadow-lg mb-4">
 
             <a
               href="{{ get_permalink() }}"
-              class="block"
+              class="block aspect-video overflow-hidden"
             >
 
               @if ($thumbnail)
 
-                <div class="aspect-video overflow-hidden bg-gray-100">
-
                   <img
                     src="{{ esc_url($thumbnail) }}"
                     alt="{{ esc_attr(get_the_title()) }}"
-                    class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                    class="w-full h-full object-cover transition-transform duration-300 hover:scale-105 rounded-xl hover:rounded-xl"
                     loading="lazy"
                   >
-
-                </div>
 
               @else
 
