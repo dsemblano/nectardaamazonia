@@ -513,30 +513,29 @@ li::marker {
 }
 
 #nossos-parceiros {
-  @apply prose lg:prose-lg max-w-none prose-h2:m-0 prose-p:mt-4 prose-img:m-0;
+  @apply prose lg:prose-lg max-w-none prose-h2:m-0 prose-p:mt-4 prose-img:m-0 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6;
 
   .parceiros-container {
-    @apply prose-a:no-underline prose-a:hover:underline prose-ul:list-none prose-a:text-white mb-4 shadow-lg;
+    @apply prose-a:no-underline prose-a:hover:underline prose-ul:list-none prose-a:text-white flex flex-col h-full bg-white border border-stone-200 rounded-lg shadow-lg overflow-hidden;
 
-    img {
-      @apply rounded-t-lg;
-      aspect-ratio: 3 / 2;
-      object-fit: cover;
+    > img {
+      @apply w-full h-36 p-5 rounded-t-lg;
+      object-fit: contain;
+      object-position: center;
     }
 
-    div {
-      @apply mt-2 p-6;
+    > div {
+      @apply p-6 flex-1 flex flex-col gap-2;
 
       h2 {
-        @apply text-xl text-verde font-bold mb-2;
+        @apply text-xl text-verde font-bold m-0 leading-snug;
       }
 
       p {
-        @apply text-base text-p;
+        @apply text-base text-p m-0 leading-relaxed;
       }
     }
   }
-
 }
 
 .post-author {
