@@ -546,7 +546,7 @@ li::marker {
 
 
 #o-que-fazemos {
-  @apply prose lg:prose-lg max-w-none prose-h2:m-0 prose-p:mt-4 prose-img:m-0 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 prose-a:no-underline prose-a:hover:underline prose-ul:list-none prose-a:text-white ;
+  @apply prose lg:prose-lg max-w-none prose-h2:m-0 prose-p:mt-4 prose-img:m-0 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 prose-a:no-underline prose-a:hover:underline prose-ul:list-none;
 
   .parceiros-container {
     @apply flex flex-col h-full bg-white border border-stone-200 rounded-lg shadow-lg overflow-hidden;
