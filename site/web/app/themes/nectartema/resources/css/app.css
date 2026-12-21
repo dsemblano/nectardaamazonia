@@ -552,7 +552,7 @@ li::marker {
     @apply flex flex-col h-full bg-white border border-stone-200 rounded-lg shadow-lg overflow-hidden;
 
     >img {
-      @apply w-full h-36 p-5 rounded-t-lg;
+      @apply w-full rounded-t-lg;
       object-fit: contain;
       object-position: center;
     }
