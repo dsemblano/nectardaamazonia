@@ -8,9 +8,9 @@
             <h3 class="">Consultoria em Meliponicultura</h3>
             <p>Consultoria técnica para criação de abelhas nativas, manejo de meliponários e desenvolvimento da produção
                 de mel.</p>
-            <a class="text-green-700"
+            {{-- <a class="text-green-700"
                 href="https://nectardaamazonia.com.br/servicos/consultoria-em-meliponicultura/">Conheça nossa
-                consultoria →</a>
+                consultoria →</a> --}}
         </div>
         <div class="servicos-info">
             <img width="188" height="215"
@@ -19,8 +19,8 @@
             <h3 class="">Diagnósticos Socioambientais</h3>
             <p>Desenvolvemos projetos participativos com comunidades tradicionais, promovendo inclusão produtiva e
                 conservação ambiental.</p>
-            <a href="https://nectardaamazonia.com.br/servicos/diagnosticos-socioambientais/">Conheça nossos diagnósticos
-                →</a>
+            {{-- <a href="https://nectardaamazonia.com.br/servicos/diagnosticos-socioambientais/">Conheça nossos diagnósticos
+                →</a> --}}
         </div>
         <div class="servicos-info">
             <img width="188" height="215"
@@ -28,8 +28,8 @@
                 alt="Ícone Implantação de Biofábricas de Abelhas" class="rounded-xl">
             <h3 class="">Implantação de Biofábricas</h3>
             <p>Planejamento e implantação de estruturas para criação e multiplicação de abelhas nativas sem ferrão.</p>
-            <a href="https://nectardaamazonia.com.br/servicos/implantacao-de-biofabricas/">Conheça nossas biofábricas
-                →</a>
+            {{-- <a href="https://nectardaamazonia.com.br/servicos/implantacao-de-biofabricas/">Conheça nossas biofábricas
+                →</a> --}}
         </div>
         <div class="servicos-info">
             <img width="188" height="215" src="{{ Vite::asset('resources/images/servicos/icone-eventos.webp') }}"
@@ -38,8 +38,8 @@
             <h3 class="">Eventos e Educação Ambiental</h3>
             <p>Palestras, workshops e atividades educativas sobre abelhas, polinização, biodiversidade e
                 sustentabilidade.</p>
-            <a href="https://nectardaamazonia.com.br/servicos/eventos-e-educacao-ambiental/">Conheça nossos eventos
-                →</a>
+            {{-- <a href="https://nectardaamazonia.com.br/servicos/eventos-e-educacao-ambiental/">Conheça nossos eventos
+                →</a> --}}
         </div>
 
     </div>
