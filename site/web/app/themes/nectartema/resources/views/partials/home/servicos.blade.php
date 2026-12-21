@@ -1,6 +1,6 @@
 <section id="servicos" class="section-home reveal-on-scroll delay-300 container mt-8 mb-8 lg:mt-10">
     <h2 class="text-center font-bold mb-8">Nossos Serviços</h2>
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 place-content-center place-items-center">
         <div class="servicos-info">
             <img width="188" height="215"
                 src="{{ Vite::asset('resources/images/servicos/Icone-Consultoria-tecnica.webp') }}"
