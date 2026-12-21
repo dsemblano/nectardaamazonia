@@ -137,12 +137,15 @@
 /* .variations label { display: none; } */
 
 
-@layer utility {
-  .container {
-    container-type: inline-size;
-    margin-inline: auto;
+@utility container {
+  container-type: inline-size;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 10vw, 10rem);
+}
 
-    padding-inline: clamp(1rem, 10vw, 10rem);
+@layer components {
+  .container-conteudo {
+    @apply container prose lg:prose-lg max-w-none mx-auto;
   }
 }
 
