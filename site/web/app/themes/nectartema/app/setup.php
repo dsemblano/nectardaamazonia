@@ -587,3 +587,14 @@ add_action('init', function () {
         resource_path('blocks/product-callout')
     );
 });
+
+add_action('wp_head', function () {
+    // Impede o carregamento para qualquer usuário logado
+    if (is_user_logged_in()) {
+        return;
+    }
+    ?>
+    <!-- Cole aqui o script do Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5180633762059604" crossorigin="anonymous"></script>
+    <?php
+});
