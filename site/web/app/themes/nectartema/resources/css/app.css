@@ -1307,6 +1307,14 @@ figure {
 
 #footer {
     margin-top: 5rem;
+
+    h2 {
+      margin-bottom: 1rem;
+    }
+
+    .wp-block-social-links {
+    justify-content: flex-start !important;
+}
 }
 
 .shrink {
