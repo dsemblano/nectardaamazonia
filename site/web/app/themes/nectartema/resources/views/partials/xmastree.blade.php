@@ -1,4 +1,4 @@
-<div class="container-xmas">
+<div class="container-xmas self-center left-8 lg:self-auto">
   <div class="xmas-scene">
     <div class="star"></div>
 
