@@ -1,0 +1,23 @@
+{
+    "apiVersion": 3,
+    "name": "acf/equipe",
+    "title": "Equipe (Hexágonos)",
+    "description": "Exibe a seção Equipe com membros em formato de hexágono via ACF.",
+    "category": "widgets",
+    "icon": "groups",
+    "keywords": [
+        "equipe",
+        "time",
+        "hexagono",
+        "acf"
+    ],
+    "acf": {
+        "mode": "preview",
+        "renderTemplate": "render.php"
+    },
+    "supports": {
+        "align": false,
+        "anchor": true,
+        "html": false
+    }
+}

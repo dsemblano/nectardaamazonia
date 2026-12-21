@@ -1,0 +1,371 @@
+/* =========================================
+   EQUIPE - LAYOUT COLMEIA
+========================================= */
+
+@layer components {
+
+    .equipe-section {
+        overflow: visible;
+    }
+
+    .equipe-section__title {
+        text-align: center;
+        margin-bottom: 2.5rem;
+    }
+
+    /* Estrutura principal */
+
+    .colmeia-wrap {
+        --hex-w: clamp(10rem, 23vw, 15.5rem);
+        --hex-h: calc(var(--hex-w) * 0.8660254);
+
+        display: grid;
+
+        /*
+         * As colunas possuem 90% da largura
+         * do hexágono, criando a sobreposição.
+         */
+        grid-template-columns:
+            repeat(2, calc(var(--hex-w) * 0.85));
+
+        /*
+         * Cada linha corresponde à metade
+         * da altura de um hexágono.
+         */
+        grid-auto-rows: calc(var(--hex-h) * 0.5);
+
+        justify-content: center;
+        align-items: start;
+
+        width: max-content;
+        max-width: 100%;
+
+        margin-inline: auto;
+
+        /*
+         * Espaço para os textos externos.
+         */
+        padding-inline: clamp(5rem, 14vw, 11rem);
+
+        overflow: visible;
+    }
+
+
+    /* =========================================
+       HEXÁGONOS
+    ========================================= */
+
+    .hex-slot {
+        position: relative;
+
+        width: var(--hex-w);
+
+        grid-row: var(--grid-row) / span 2;
+        grid-column: 1;
+
+        min-width: 0;
+
+        z-index: 1;
+    }
+
+    .hex-slot--col-left {
+        grid-column: 1;
+    }
+
+    .hex-slot--col-right {
+        grid-column: 2;
+
+        /*
+         * Deslocamento horizontal para criar
+         * o encaixe entre os hexágonos.
+         */
+        transform: translateX(-10%);
+
+        z-index: 2;
+    }
+
+    .hex-slot:hover,
+    .hex-slot:focus-within {
+        z-index: 20;
+    }
+
+
+    /* Moldura */
+
+    .hex-frame {
+        position: relative;
+
+        width: 100%;
+
+        aspect-ratio: 1.1547 / 1;
+
+        padding: clamp(5px, 0.7vw, 8px);
+
+        background-color: #f5b800;
+
+        clip-path: polygon(
+            25% 0%,
+            75% 0%,
+            100% 50%,
+            75% 100%,
+            25% 100%,
+            0% 50%
+        );
+
+        flex-shrink: 0;
+
+        transition:
+            transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+            filter 0.28s ease;
+    }
+
+    .hex-frame__inner {
+        width: 100%;
+        height: 100%;
+
+        overflow: hidden;
+
+        clip-path: polygon(
+            25% 0%,
+            75% 0%,
+            100% 50%,
+            75% 100%,
+            25% 100%,
+            0% 50%
+        );
+
+        background-color: #e5e7eb;
+    }
+
+    .hex-frame__img {
+        display: block;
+
+        width: 100%;
+        height: 100%;
+
+        object-fit: cover;
+        object-position: 50% 20%;
+
+        transition:
+            transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+            filter 0.35s ease;
+    }
+
+
+    /* Hover */
+
+    .hex-slot:hover .hex-frame,
+    .hex-slot:focus-within .hex-frame {
+        transform: scale(1.045);
+
+        filter: drop-shadow(
+            0 12px 20px rgba(245, 184, 0, 0.28)
+        );
+    }
+
+    .hex-slot:hover .hex-frame__img,
+    .hex-slot:focus-within .hex-frame__img {
+        transform: scale(1.07);
+
+        filter: brightness(1.06) contrast(1.04);
+    }
+
+
+    /* =========================================
+       TEXTOS
+    ========================================= */
+
+    .hex-label {
+        position: absolute;
+
+        top: 50%;
+
+        transform: translateY(-50%);
+
+        width: max-content;
+        max-width: min(11rem, 22vw);
+
+        font-size: clamp(0.7rem, 1.5vw, 1.125rem);
+        line-height: 1.2;
+
+        white-space: normal;
+        overflow-wrap: break-word;
+    }
+
+
+    /* Texto à esquerda */
+
+    .hex-slot--texto-esquerda .hex-label {
+        right: calc(100% + 1rem);
+
+        text-align: right;
+    }
+
+
+    /* Texto à direita */
+
+    .hex-slot--texto-direita .hex-label {
+        left: calc(100% + 1rem);
+
+        text-align: left;
+    }
+
+
+    /* Primeiro membro: texto no topo à direita */
+
+    .hex-slot--texto-topo-direita .hex-label {
+        top: 12%;
+        left: calc(100% + 1rem);
+
+        transform: none;
+
+        text-align: left;
+    }
+
+
+    /* Nome */
+
+    .membro-nome {
+        margin: 0;
+
+        font-style: italic;
+        font-weight: 700;
+
+        font-size: 1em;
+        line-height: 1.2;
+
+        color: #243b2b;
+
+        transition:
+            color 0.25s ease,
+            transform 0.25s ease;
+    }
+
+
+    /* Cargo */
+
+    .membro-cargo {
+        margin: 0.25rem 0 0;
+
+        font-size: 0.78em;
+        line-height: 1.35;
+
+        color: #b56c37;
+    }
+
+
+    /* Hover no texto */
+
+    .equipe-section .hex-slot:hover .membro-nome,
+    .equipe-section .hex-slot:focus-within .membro-nome {
+        color: #d97706;
+        transform: translateX(0.2rem);
+    }
+
+
+/* =========================================
+   RESPONSIVIDADE - MANTÉM A COLMEIA
+========================================= */
+
+@media (max-width: 767px) {
+
+    .equipe-section__title {
+        margin-bottom: 1.75rem;
+    }
+
+    .colmeia-wrap {
+        /*
+         * Hexágonos menores no celular,
+         * mantendo a proporção do desktop.
+         */
+        --hex-w: clamp(5.25rem, 23vw, 7.5rem);
+        --hex-h: calc(var(--hex-w) * 0.8660254);
+
+        display: grid;
+
+        grid-template-columns:
+            repeat(2, calc(var(--hex-w) * 0.85));
+
+        grid-auto-rows: calc(var(--hex-h) * 0.5);
+
+        justify-content: center;
+        align-items: start;
+
+        width: max-content;
+        max-width: 100%;
+
+        padding-inline: clamp(3.75rem, 14vw, 5rem);
+
+        margin-inline: auto;
+    }
+
+    /*
+     * Mantém as posições alternadas.
+     */
+    .hex-slot--col-left {
+        grid-column: 1;
+    }
+
+    .hex-slot--col-right {
+        grid-column: 2;
+        transform: translateX(-10%);
+    }
+
+    /*
+     * Textos menores e com largura limitada.
+     */
+    .hex-label {
+        max-width: min(7rem, 22vw);
+
+        font-size: clamp(0.68rem, 2.8vw, 0.82rem);
+
+        line-height: 1.2;
+    }
+
+    .hex-slot--texto-esquerda .hex-label {
+        right: calc(100% + 0.55rem);
+        text-align: right;
+    }
+
+    .hex-slot--texto-direita .hex-label {
+        left: calc(100% + 0.55rem);
+        text-align: left;
+    }
+
+    .hex-slot--texto-topo-direita .hex-label {
+        top: -10%;
+        left: calc(100% + 0.55rem);
+
+        transform: none;
+        text-align: left;
+    }
+
+}
+
+
+    /* =========================================
+       ACESSIBILIDADE
+    ========================================= */
+
+    @media (prefers-reduced-motion: reduce) {
+
+        .hex-slot,
+        .hex-frame,
+        .hex-frame__img,
+        .membro-nome {
+            transition: none;
+        }
+
+        .hex-slot:hover .hex-frame,
+        .hex-slot:focus-within .hex-frame,
+        .hex-slot:hover .hex-frame__img,
+        .hex-slot:focus-within .hex-frame__img,
+        .equipe-section .hex-slot:hover .membro-nome,
+        .equipe-section .hex-slot:focus-within .membro-nome {
+            transform: none;
+            filter: none;
+        }
+
+    }
+
+}

@@ -305,7 +305,8 @@ add_action('woocommerce_email_customer_details', function ($order, $sent_to_admi
  * Função auxiliar interna para centralizar a checagem do ecossistema WooCommerce.
  * Evita redundância de processamento e mantém o código DRY.
  */
-function nectar_is_woocommerce_page() {
+function nectar_is_woocommerce_page()
+{
     if (function_exists('is_woocommerce')) {
         return is_woocommerce() || is_cart() || is_checkout() || is_account_page();
     }
@@ -318,7 +319,7 @@ function nectar_is_woocommerce_page() {
  */
 add_action('wp_print_styles', function () {
     global $wp_styles;
-    
+
     if (empty($wp_styles->queue)) {
         return;
     }
@@ -336,7 +337,7 @@ add_action('wp_print_styles', function () {
     foreach ($wp_styles->queue as $handle) {
         if (isset($wp_styles->registered[$handle])) {
             $src = $wp_styles->registered[$handle]->src;
-            
+
             foreach ($css_to_always_remove as $css_path) {
                 if (strpos($src, $css_path) !== false) {
                     wp_dequeue_style($handle);
@@ -366,7 +367,7 @@ add_action('wp_enqueue_scripts', function () {
         'woocommerce-general',
         'woocommerce_frontend_styles',
         'woocommerce-inline', // Algumas versões do Woo injetam CSS inline aqui
-        
+
         // Block Styles (Atualizados para Woo 10.x+)
         'wc-blocks',
         'wc-blocks-style',
@@ -593,8 +594,14 @@ add_action('wp_head', function () {
     if (is_user_logged_in()) {
         return;
     }
-    ?>
+?>
     <!-- Cole aqui o script do Google AdSense -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5180633762059604" crossorigin="anonymous"></script>
-    <?php
+<?php
+});
+
+add_action('init', function () {
+    register_block_type(
+        resource_path('blocks/equipe')
+    );
 });

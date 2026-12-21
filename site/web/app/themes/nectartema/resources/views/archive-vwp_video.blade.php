@@ -2,7 +2,7 @@
 
 @section('content')
 
-  <div class="container mx-auto px-4 py-12">
+  <div class="container-conteudo">
 
     <header class="mb-10">
       <h1 class="text-4xl font-bold">
@@ -17,7 +17,7 @@
 
     @if (have_posts())
 
-      <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+      <section class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
 
         @while (have_posts())
 
