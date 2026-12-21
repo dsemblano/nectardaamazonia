@@ -31,7 +31,7 @@
   --color-marrom: #7B4F1E;
   --color-verde: #294023;
   --color-header: #f5f5dc;
-  --color-footer: #E2E297;
+  --color-footer: #1A3326;
   --color-fundo: #f2f4f7;
   --color-melescuro: #A2571B;
   --color-correios: #046bd2;
@@ -180,14 +180,13 @@ h6 {
 }
 
 h1:not(.text-white),
-h2:not(.text-white),
+h2:not(.text-white):not(.widgettitle):not(.wp-block-heading):not(.gb-text),
 h3,
 h4,
 h1.wp-block-heading,
 h1.woocommerce-products-header__title,
 h2#artigos-e-blog,
 .zolo-post-title,
-.wp-block-heading,
 h1.product_title {
   color: var(--color-verde);
 }
@@ -628,7 +627,7 @@ li::marker {
   box-shadow: 0px -7px 10px -12px rgba(0, 0, 0, 0.5);
 
   p {
-    @apply prose max-w-none prose-p:text-base prose-a:no-underline hover:prose-a:underline prose-a:text-p mb-1;
+    @apply prose max-w-none prose-p:text-base prose-a:text-white prose-p:text-white prose-a:no-underline hover:prose-a:underline mb-1;
   }
 
   ul#menu-footer {
