@@ -2,7 +2,8 @@
 
 @section('content')
 
-  <div class="container-conteudo">
+  <div class="container-conteudo mt-8">
+    {!! do_shortcode('[tsf_breadcrumb sep="⬢"]', ['title' => 'Vídeos']) !!}
 
     <header class="mb-10">
       <h1 class="text-4xl font-bold">
