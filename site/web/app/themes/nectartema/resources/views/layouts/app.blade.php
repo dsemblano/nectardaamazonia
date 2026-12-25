@@ -76,7 +76,7 @@ window.partytown = {
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 
-<body @php(body_class())>
+<body @php(body_class('bg-fundo'))>
     {{-- @include('partials.gtmbody') --}}
     @php(wp_body_open())
 
