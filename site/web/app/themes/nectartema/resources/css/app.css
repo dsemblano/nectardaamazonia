@@ -1163,6 +1163,14 @@ figure.w-full img {
   }
 }
 
+.wc-breadcrumb {
+  .breadcrumb-item {
+    &:not(:last-child)::after { 
+       margin: 0 0.5rem
+    }
+  }
+}
+
 /* Pagination */
 .pagination {
   @apply text-p my-14;
