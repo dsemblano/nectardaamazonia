@@ -595,7 +595,6 @@ add_action('wp_head', function () {
         return;
     }
 ?>
-    <!-- Cole aqui o script do Google AdSense -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5180633762059604" crossorigin="anonymous"></script>
 <?php
 });
