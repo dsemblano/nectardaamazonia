@@ -299,3 +299,7 @@ add_filter('woocommerce_short_description', static function ($content) use (&$re
     return $content;
 
 }, 8);
+
+add_filter('rp4wp_append_content', function () {
+    return false;
+});

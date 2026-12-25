@@ -1598,3 +1598,37 @@ figure {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
+.hex-article-shell {
+  clip-path: polygon(24px 0, calc(100% - 24px) 0, 100% 24px, 100% 100%, 0 100%, 0 24px);
+}
+
+@media (min-width: 768px) {
+  .hex-article-shell {
+    clip-path: polygon(40px 0, calc(100% - 40px) 0, 100% 40px, 100% 100%, 0 100%, 0 40px);
+  }
+}
+
+.hex-amber-stroke {
+  stroke: url(#hexAmberFade);
+}
+
+.hex-shell-mask {
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 400' preserveAspectRatio='none'%3E%3Cpath d='M 20 400 L 20 56 L 68 18 L 932 18 L 980 56 L 980 400 Z' fill='%23000' stroke='%23000' stroke-width='36' stroke-linejoin='round'/%3E%3C/svg%3E");
+  mask-repeat: no-repeat;
+  mask-size: 100% 100%;
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 400' preserveAspectRatio='none'%3E%3Cpath d='M 20 400 L 20 56 L 68 18 L 932 18 L 980 56 L 980 400 Z' fill='%23000' stroke='%23000' stroke-width='36' stroke-linejoin='round'/%3E%3C/svg%3E");
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+}
+
+.article-hex-cap {
+  clip-path: polygon(28px 0, calc(100% - 28px) 0, 100% 28px, 100% 100%, 0 100%, 0 28px);
+}
+
+.article-hex-top svg,
+.article-hex-bottom svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
