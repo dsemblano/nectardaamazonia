@@ -303,3 +303,16 @@ add_filter('woocommerce_short_description', static function ($content) use (&$re
 add_filter('rp4wp_append_content', function () {
     return false;
 });
+
+add_filter('do_shortcode_tag', function (string $output, string $tag): string {
+    if ($tag !== 'tsf_breadcrumb') {
+        return $output;
+    }
+
+    return preg_replace(
+        '/class="([^"]*\btsf-breadcrumb\b[^"]*)"/',
+        'class="$1 not-prose"',
+        $output,
+        1
+    ) ?? $output;
+}, 10, 2);
