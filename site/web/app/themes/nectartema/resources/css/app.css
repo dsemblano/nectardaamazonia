@@ -191,6 +191,10 @@ h1.product_title {
   color: var(--color-verde);
 }
 
+h2.wp-block-heading {
+  margin-top: 1rem;
+}
+
 p {
   word-break: break-word;
 }
