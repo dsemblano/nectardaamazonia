@@ -135,7 +135,7 @@
         {{-- Corpo da matéria --}}
         <div class="relative -mt-px bg-white px-5 pb-4 sm:px-8 md:px-12 md:pb-6">
             <article
-                class="mx-auto prose lg:prose-lg prose-a:no-underline prose-h3:text-xl prose-h2:mt-0 prose-picture:mt-0 pt-0 md:pt-8"
+                class="mx-auto prose lg:prose-lg prose-a:no-underline prose-h3:text-xl prose-h2:mt-0 prose-picture:mt-0 pt-0"
                 @php(post_class('h-entry'))>
 
                 <header>
